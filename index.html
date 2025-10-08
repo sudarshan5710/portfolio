@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudarshan - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="home-page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <!-- Background Video -->
+        <div class="home-video-bg">
+            <video autoplay muted loop id="homeVideo">
+                <source src="frontpage.webm" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <div class="container">
+            <div class="left-aligned-content">
+                <h1 class="main-title">Sudarshan.</h1>
+                <div class="profession-container">
+                    <span class="profession" id="typing-text"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="cta-button primary-btn">
+                        <i class="fas fa-code"></i>
+                        View my work
+                    </a>
+                    <a href="#contact" class="cta-button secondary-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Get in touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <!-- Background Image -->
+        <div class="projects-bg">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80" alt="Projects Background">
+        </div>
+        
+        <div class="container">
+            <div class="projects-showcase-container">
+                <!-- Left Side - Title and Description -->
+                <div class="projects-info">
+                    <div class="section-header">
+                        <h2>My Projects</h2>
+                        <p>Here are some of the projects I've worked on recently</p>
+                    </div>
+                </div>
+                
+                <!-- Right Side - Automated Project Showcase -->
+                <div class="projects-showcase">
+                    <div class="white-wall">
+                        <div class="project-card active" data-project="1">
+                            <div class="project-content">
+                                <div class="project-icon">
+                                    <i class="fas fa-paw"></i>
+                                </div>
+                                <h3>Dog Parent</h3>
+                                <div class="project-tags">
+                                    <span>Pet Care</span>
+                                    <span>Mobile App</span>
+                                </div>
+                                <div class="project-description">
+                                    <p>A comprehensive mobile application for dog owners to track their pet's health, schedule vet appointments, and connect with other dog parents.</p>
+                                    <div class="project-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Platform:</span>
+                                            <span class="detail-value">iOS & Android</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Tech Stack:</span>
+                                            <span class="detail-value">React Native, Firebase</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Status:</span>
+                                            <span class="detail-value completed">Completed</span>
+                                        </div>
+                                    </div>
+                                    <div class="project-stats">
+                                        <div class="stat">
+                                            <span class="stat-number">15K+</span>
+                                            <span class="stat-label">Users</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="stat-number">4.8</span>
+                                            <span class="stat-label">Rating</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card" data-project="2">
+                            <div class="project-content">
+                                <div class="project-icon">
+                                    <i class="fas fa-running"></i>
+                                </div>
+                                <h3>Running Tracker</h3>
+                                <div class="project-tags">
+                                    <span>Fitness</span>
+                                    <span>Tracking</span>
+                                </div>
+                                <div class="project-description">
+                                    <p>Advanced running application with GPS tracking, pace analysis, and personalized training plans. Includes social features for challenges.</p>
+                                    <div class="project-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Platform:</span>
+                                            <span class="detail-value">Web & Mobile</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Tech Stack:</span>
+                                            <span class="detail-value">Vue.js, Node.js, MongoDB</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Status:</span>
+                                            <span class="detail-value in-progress">In Progress</span>
+                                        </div>
+                                    </div>
+                                    <div class="project-stats">
+                                        <div class="stat">
+                                            <span class="stat-number">8K+</span>
+                                            <span class="stat-label">Runners</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="stat-number">12K</span>
+                                            <span class="stat-label">Routes</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card" data-project="3">
+                            <div class="project-content">
+                                <div class="project-icon">
+                                    <i class="fas fa-mountain"></i>
+                                </div>
+                                <h3>Outdoors Explorer</h3>
+                                <div class="project-tags">
+                                    <span>Adventure</span>
+                                    <span>Community</span>
+                                </div>
+                                <div class="project-description">
+                                    <p>Community platform for outdoor enthusiasts to discover trails, share experiences, and plan adventures with like-minded people.</p>
+                                    <div class="project-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Platform:</span>
+                                            <span class="detail-value">Web App</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Tech Stack:</span>
+                                            <span class="detail-value">React, Express, PostgreSQL</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Status:</span>
+                                            <span class="detail-value completed">Completed</span>
+                                        </div>
+                                    </div>
+                                    <div class="project-stats">
+                                        <div class="stat">
+                                            <span class="stat-number">25K+</span>
+                                            <span class="stat-label">Members</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="stat-number">500+</span>
+                                            <span class="stat-label">Trails</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card" data-project="4">
+                            <div class="project-content">
+                                <div class="project-icon">
+                                    <i class="fas fa-paint-brush"></i>
+                                </div>
+                                <h3>PS Design Studio</h3>
+                                <div class="project-tags">
+                                    <span>Design</span>
+                                    <span>Creative</span>
+                                </div>
+                                <div class="project-description">
+                                    <p>Creative design platform offering custom graphics, branding solutions, and digital artwork for businesses and individuals.</p>
+                                    <div class="project-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Platform:</span>
+                                            <span class="detail-value">Web Platform</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Tech Stack:</span>
+                                            <span class="detail-value">Angular, Python, AWS</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Status:</span>
+                                            <span class="detail-value completed">Completed</span>
+                                        </div>
+                                    </div>
+                                    <div class="project-stats">
+                                        <div class="stat">
+                                            <span class="stat-number">200+</span>
+                                            <span class="stat-label">Clients</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="stat-number">4.9</span>
+                                            <span class="stat-label">Rating</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="about-horizontal-scroll">
+            <!-- Slide 1: Introduction (Image Background) -->
+            <div class="about-slide active" id="slide1">
+                <div class="slide-media-bg">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80" alt="Introduction Background">
+                </div>
+                <div class="slide-content">
+                    <div class="slide-header">
+                        <h2>Creative Presentation</h2>
+                        <h1>INTRODUCTION</h1>
+                    </div>
+                    <div class="slide-main">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+                        <div class="signature">
+                            <h3>Anna Katrina Marchesi</h3>
+                            <p>www.reallygreatsite.com</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Red Dot Navigation -->
+                <div class="red-dot-nav">
+                    <div class="red-dot active" data-slide="0"></div>
+                    <div class="red-dot" data-slide="1"></div>
+                    <div class="red-dot" data-slide="2"></div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Education (Image Background) -->
+            <div class="about-slide" id="slide2">
+                <div class="slide-media-bg">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Education Background">
+                </div>
+                <div class="slide-content">
+                    <div class="slide-header">
+                        <h2>Creative Presentation</h2>
+                        <h1>EDUCATION</h1>
+                    </div>
+                    <div class="slide-main education-timeline">
+                        <div class="education-item">
+                            <div class="year">2019</div>
+                            <div class="university">Borcelle University</div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                        <div class="education-item">
+                            <div class="year">2020</div>
+                            <div class="university">Giggling University</div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                        <div class="education-item">
+                            <div class="year">2021</div>
+                            <div class="university">Rimberto University</div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                        <div class="signature">
+                            <h3>Anna Katrina Marchesi</h3>
+                            <p>www.reallygreatsite.com</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Red Dot Navigation -->
+                <div class="red-dot-nav">
+                    <div class="red-dot" data-slide="0"></div>
+                    <div class="red-dot active" data-slide="1"></div>
+                    <div class="red-dot" data-slide="2"></div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Personal Skills (Video Background) -->
+            <div class="about-slide" id="slide3">
+                <div class="slide-media-bg video-bg">
+                    <video autoplay muted loop>
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-digital-background-339-large.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide-content">
+                    <div class="slide-header">
+                        <h2>Creative Presentation</h2>
+                        <h1>PERSONAL SKILLS</h1>
+                    </div>
+                    <div class="slide-main skills-section">
+                        <div class="skill-item">
+                            <h3>Photography</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et</p>
+                        </div>
+                        <div class="skill-item">
+                            <h3>Design</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et</p>
+                        </div>
+                        <div class="skill-item">
+                            <h3>Development</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et</p>
+                        </div>
+                        <div class="signature">
+                            <h3>Anna Katrina Marchesi</h3>
+                            <p>www.reallygreatsite.com</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Red Dot Navigation -->
+                <div class="red-dot-nav">
+                    <div class="red-dot" data-slide="0"></div>
+                    <div class="red-dot" data-slide="1"></div>
+                    <div class="red-dot active" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="left-aligned-content">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Get In Touch</h2>
+                        <p>I'm always interested in new opportunities and exciting projects. Let's talk about how we can work together!</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>sudarshan@elescipt.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h3>Phone</h3>
+                                    <p>+91 8625814604</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>Pune, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://github.com/" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/feed/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required>
+                                <label for="name">Your Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required>
+                                <label for="email">Your Email</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" required>
+                                <label for="subject">Subject</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <label for="message">Your Message</label>
+                            </div>
+                            
+                            <button type="submit" class="cta-button primary-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Sudarshan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
